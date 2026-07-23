@@ -34,4 +34,4 @@ processes (Voyant, Notton et al 2017). However, almost all existing ML-based sol
 forecasting studies have focused on Europe, North America, and Asia, with very
 limited coverage of West Africa and virtually no studies targeting The Gambia at the
 national level.
-Page 
+
